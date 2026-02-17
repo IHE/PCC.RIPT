@@ -24,8 +24,37 @@ jurisdiction: 'http://unstats.un.org/unsd/methods/m49/m49.htm#001'
 # copyright: IHE http://www.ihe.net/Governance/#Intellectual_Property
 copyrightYear: 2023+
 releaseLabel: ci-build
+
+
 dependencies:
-  hl7.fhir.uv.ips: 1.0.0
+  hl7.fhir.uv.ips:
+    id: hl7ips
+    uri: http://hl7.org/fhir/uv/ips/ImplementationGuide/hl7.fhir.uv.ips
+    version: 1.1.x
+  ihe.pcc.odh: 
+    id: ihepccodh
+    version: 1.0.0
+  ihe.iti.pdqm: 
+    id: ihepdqm
+    uri: https://profiles.ihe.net/ITI/PDQm/ImplementationGuide/ihe.iti.pdqm
+    version: 3.0.x
+  hl7.fhir.us.core:
+    id: USCore
+    uri: http://hl7.org/fhir/us/core/ImplementationGuide/hl7.fhir.us.core 
+    version: 8.0.x
+  hl7.cda.uv.core: 
+    id: ClinicalDocumentArchitecture
+    uri: http://hl7.org/cda/stds/core/ImplementationGuide/hl7.cda.uv.core
+    version: 2.0.1-sd
+  hl7.terminology:
+    id: HL7Terminology
+    version: 6.5.0
+    uri: http://terminology.hl7.org/ImplementationGuide/hl7.terminology
+  hl7.fhir.uv.extensions:
+    id: FHIRExtensionPack
+    version: 5.2.0
+    uri: http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions
+
 
 parameters:  # see https://confluence.hl7.org/display/FHIR/Implementation+Guide+Parameters
   path-resource:

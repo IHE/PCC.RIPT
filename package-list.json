@@ -1,6 +1,6 @@
 {
  "package-id" : "ihe.pcc.ript",
- "title" : "IHE PCC - Routine Interfacility Patient Transport (RIPT)", 
+ "title" : "IHE PCC - Referral for Interfacility Patient Transport (RIPT)", 
  "canonical" : "http://profiles.ihe.net/PCC/RIPT", 
  "introduction" : "This Implementation Guide addresses patient transport between hospitals and Emergency Medical Service (EMS) systems. Defining the hospital patient discharge documentation provided to the EMS transport team that informs them of important patient care information.",
  "list" : [{

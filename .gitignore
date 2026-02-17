@@ -4,6 +4,7 @@ template
 output
 input-cache
 fsh-generated
+/.vscode
 /_genonce.sh
 /_gencontinuous.bat
 /_gencontinuous.sh

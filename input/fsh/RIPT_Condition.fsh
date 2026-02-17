@@ -7,11 +7,12 @@ Within the Problems section the Content Creator SHALL be able to create a Condit
 behaviors that may affect transport personnel (e.g., combativeness)."
 
 * code from Condition_PCS_VS
-* code.comment = """
+* code ^comment = """
 TBD
 """
 
 ValueSet: Condition_PCS_VS
 Description: "TBD"
 Id: Condition.PCS.VS
-include all codes from  http://hl7.org/fhir/uv/ips/ValueSet/problems-snomed-absent-unknown-uv-ips and http://hl7.org/fhir/sid/icd-10
+* include codes from system http://hl7.org/fhir/uv/ips/CodeSystem/absent-unknown-uv-ips 
+* include codes from system http://hl7.org/fhir/sid/icd-10

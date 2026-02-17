@@ -99,8 +99,8 @@ the following cardinalities follow the documentation in the RIPT profile:
 * section[sectionTransportInstructions].entry[DestinationInformation] only Reference(Location)
 
 
-* section[sectionProblems].entry[problem] Reference(IHE_RIPT_Condition)
+* section[sectionProblems].entry[problem] only Reference(IHE_RIPT_Condition)
 
-* section[sectionProceduresHx].entry[procedure] Reference(IHE_RIPT_Procedures)
+* section[sectionProceduresHx].entry[procedure] only Reference(IHE_RIPT_Procedures)
 
-* section[sectionAllergies].entry[allergyOrIntolerance] Reference(IHE_RIPT_AllergyIntolerance)
+* section[sectionAllergies].entry[allergyOrIntolerance] only Reference(IHE_RIPT_AllergyIntolerance)

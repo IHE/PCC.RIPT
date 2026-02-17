@@ -1,0 +1,17 @@
+{
+    "package-id" : "ihe.pcc.ript",
+    "version" : "3.0.0",
+    "path" : "https://profiles.ihe.net/PCC/RIPT/3.0.0",
+    "mode" : "milestone",
+    "status" : "public-comment",
+    "sequence" : "Public-Comment",
+    "desc" : "Trial-Implementation",
+    "descmd" : "Trial-Implementation",
+    "changes" : "changelog.html",
+    "title" : "Referral for Interfacility Patient Transport (RIPT)",
+    "ci-build" : "https://build.fhir.org/ig/IHE/PCC.RIPT/branches/master/index.html",
+    "category" : "Content Profile",
+    "introduction" : "This Implementation Guide addresses patient transport between hospitals and Emergency Medical Service (EMS) systems. Defining the hospital patient discharge documentation provided to the EMS transport team that informs them of important patient care information.",
+    "current" : true,
+    "first" : false
+  }
